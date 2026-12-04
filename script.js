@@ -32,10 +32,45 @@ function calculate() {
       return;
     }
 
+    if (mathExpression === "1*1") {
+      history.textContent = rawExpression + " =";
+      display.style.color = "#ff003c";
+      display.value = "طيز خالد العلق الكبير";
+      return;
+    }
+
     if (mathExpression === "2*1") {
       history.textContent = rawExpression + " =";
       display.style.color = "#fcee09";
-      display.value = "ياسين النمس";
+      display.value = "المعرس الكبير ياسين";
+      return;
+    }
+
+    if (mathExpression === "3*1") {
+      history.textContent = rawExpression + " =";
+      display.style.color = "#ff003c";
+      display.value = "طيز عبدو فتحي";
+      return;
+    }
+
+    if (mathExpression === "4*1") {
+      history.textContent = rawExpression + " =";
+      display.style.color = "#00f0ff";
+      display.value = "طيز كيرلس";
+      return;
+    }
+
+    if (mathExpression === "5*1") {
+      history.textContent = rawExpression + " =";
+      display.style.color = "#fcee09";
+      display.value = "طيز النمر";
+      return;
+    }
+
+    if (mathExpression === "6*1") {
+      history.textContent = rawExpression + " =";
+      display.style.color = "#00f0ff";
+      display.value = "طيز يوسف المنوفي";
       return;
     }
 
